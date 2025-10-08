@@ -69,6 +69,13 @@ export { default as CatedralModal } from './components/modal.js';
 export { default as CatedralTabs } from './components/tabs.js';
 
 /**
+ * Componente de Header dinâmico.
+ * Exibe um header com título, botão de menu e slot para menu customizado.
+ * @see {@link ./components/header.js}
+ */
+export { default as CatedralHeader } from './components/header.js';
+
+/**
  * Hub central para gerenciamento de múltiplos stores.
  * Contém instâncias de stores para LocalStorage, SessionStorage e IndexedDB.
  * @see {@link ./stores/hub.store.js}
